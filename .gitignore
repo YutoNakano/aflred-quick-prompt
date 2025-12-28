@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Alfred
+*.alfredworkflow
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data files (user-specific)
+code-prompts.json
